@@ -1,0 +1,7 @@
+{
+  "household": "sample_home",
+  "month": "sample_month",
+  "capacity_kw": "sample_capacity",
+  "generation_kwh": "sample_generation",
+  "irradiance": "sample_solar_index"
+}

@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.joblib
+*.pkl
+*.parquet
+*.xlsx
+*.csv
+!fixtures/synthetic.csv
